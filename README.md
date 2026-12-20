@@ -11,15 +11,12 @@ Connectome-based classification (PLS-DA) of LSD vs placebo and first-episode psy
 
 | Folder | Contents |
 |---|---|
-| `shared_functions/` | PLS-DA, d′/criterion c, residualization, z-scoring, FDR helpers |
-| `01_connectomes/` | Parcellation, edge construction, network-interaction indexing |
-| `02_within_dataset_classification/` | FEP-HC and LSD-placebo classifiers with permutation testing |
-| `03_univariate/` | Univariate connectivity comparisons |
-| `04_cross_application/` | Transfer of classifiers between datasets |
-| `05_symptoms/` | Relationship to PANSS / YMRS in FEP |
-| `figures_tables/` | Scripts producing manuscript figures and tables |
-
-Folders are numbered in the order the analyses are run.
+| `within_dataset_classification/FEP_HC/` | FEP vs HC classifiers: 100 × 10-fold CV, 1/2/3 components, 5,000 permutations, FDR |
+| `within_dataset_classification/LSD_placebo/` | LSD vs placebo classifiers, with within-subject label swapping |
+| `univariate/` | FEP > HC and LSD > placebo for the selected network-interactions (Table 2) |
+| `cross_application/FEP_to_LSD/` | FEP-HC classifiers applied to LSD-placebo |
+| `cross_application/LSD_to_FEP/` | LSD-placebo classifiers applied to FEP-HC (Table 3, Suppl. S5–S6) |
+| `symptoms/` | PANSS / YMRS Spearman correlations and Welch's t-tests |
 
 ## Data
 
