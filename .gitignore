@@ -1,0 +1,25 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.autosave
+octave-workspace
+
+# Data — never commit participant data
+*.mat
+*.nii
+*.nii.gz
+*.csv
+*.tsv
+*.xlsx
+*.h5
+data/
+results/
+
+# OS
+.DS_Store
+Thumbs.db
